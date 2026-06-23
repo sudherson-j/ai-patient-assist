@@ -1,0 +1,294 @@
+HEALTHCARE SERVICES
+Comprehensive Policy & Procedure Manual
+Document Generated: June 22, 2026
+
+COMPANY DETAILS
+Organization Name: MedCare Healthcare Solutions Ltd.
+Established: 2010
+License Number: HC-2010-08-45678
+Headquarters: 123 Medical Plaza, Health City, HC 45000
+Phone: +1-800-MEDCARE (633-2273)
+Email: info@medcare-healthcare.com
+Website: www.medcare-healthcare.com
+Registration Authority: State Medical Board & Health Department
+Accreditation: JCAHO, CAP, CLIA Certified
+Operating Hours: 24/7 Emergency | 8 AM - 6 PM Outpatient Services
+
+Service Divisions:
+- Emergency Department (ED)
+- Outpatient Clinics (General Practice, Specialties)
+- Laboratory Services (Clinical & Diagnostic)
+- Medical Imaging (X-Ray, CT, MRI, Ultrasound)
+- Surgical Services (General, Orthopedic, Cardiac)
+- Pharmacy Services
+
+================================================================================
+BILLING & PAYMENT POLICIES
+================================================================================
+
+1. BILLING OVERVIEW
+MedCare Healthcare Solutions operates on a comprehensive billing system that ensures transparent pricing and patient accountability. All services are billed according to service type, complexity, and insurance coverage status.
+
+2. BILLING RATES & CHARGES
+Service Type | Insurance Rate | Self-Pay Rate | Notes
+General Consultation | $150 | $200 | Per visit, 30 minutes
+Specialist Consultation | $250 | $350 | Per visit, 45 minutes
+Emergency Department | $500-$2000 | $600-$2500 | Varies by severity
+Lab Tests (Basic Panel) | $100-$300 | $150-$400 | Includes 10-15 tests
+CT Scan | $1,200 | $1,600 | With contrast
+MRI Scan | $1,500 | $2,000 | 1 hour scan
+X-Ray | $200 | $300 | Basic imaging
+Surgery (Minor) | $3,000-$5,000 | $4,000-$6,500 | Excludes anesthesia
+Hospitalization (per day) | $1,500 | $2,000 | Standard room
+ICU (per day) | $3,500 | $4,500 | Intensive care
+
+3. PAYMENT METHODS
+- Cash & Check
+- Credit/Debit Cards (Visa, Mastercard, American Express)
+- Insurance (see insurance section)
+- Bank Transfers
+- Online Payment Portal (www.medcare-healthcare.com/pay)
+- Medical Financing Options (0% APR for 12 months if approved)
+
+4. PAYMENT POLICIES
+Payment Timing: Payment is due within 30 days of service or upon discharge. Emergency cases may require pre-authorization verification.
+
+Insurance Claims: For insured patients, we bill insurance within 5 business days. Patients are responsible for copays, deductibles, and coinsurance at time of service.
+
+Deductibles: Patient must meet annual deductible before insurance coverage begins. Self-pay patients receive 10% discount if full payment made within 7 days.
+
+Late Payment Policy: Overdue accounts (90+ days) may be referred to collections. Interest charge of 1.5% per month applies to outstanding balances.
+
+Financial Hardship: Patients facing financial difficulties may apply for payment plans (3-12 months, no interest) or charity care (based on income verification).
+
+================================================================================
+INSURANCE DETAILS & COVERAGE
+================================================================================
+
+1. ACCEPTED INSURANCE PLANS
+MedCare Healthcare is a participating provider with major insurance networks and accepts most commercial, government, and managed care plans.
+
+Plan Name | Network Status | Coverage % | Copay
+BlueCross BlueShield | In-Network | 80-90% | $25-$50
+Aetna Health | In-Network | 80% | $30-$60
+United Healthcare | In-Network | 85% | $25-$40
+Cigna | In-Network | 80% | $30-$50
+Humana | In-Network | 75-80% | $40-$75
+Medicare Advantage | In-Network | 80-90% | $20-$100
+Medicaid | In-Network | 100% | $3-$5
+Out-of-Network Plans | Out-of-Network | 50-60% | Variable
+
+2. COVERAGE DETAILS
+Preventive Services: 100% covered (annual physicals, vaccinations, cancer screening)
+Emergency Services: 80-90% covered after deductible
+Inpatient Hospital Care: 80% covered; patient pays copay + coinsurance
+Outpatient Surgery: 80% covered; subject to surgical facility fee
+Lab & Diagnostic Tests: 90% covered (routine); 80% (advanced imaging)
+Prescription Medications: 70-80% covered; subject to formulary
+Specialist Care: 80% after copay ($30-$50)
+Physical Therapy: 80% up to 30 visits/year
+
+3. WHAT IS NOT COVERED
+- Cosmetic procedures (unless medically necessary)
+- Elective procedures not pre-authorized
+- Weight loss programs & bariatric surgery (unless meets medical criteria)
+- Fertility treatments & assisted reproduction
+- Dental services & orthodontics
+- Vision services & corrective lenses
+- Alternative medicine (acupuncture, chiropractic - varies by plan)
+- Experimental treatments not FDA-approved
+- Services from non-participating providers (unless emergency)
+
+4. DEDUCTIBLE & OUT-OF-POCKET LIMITS
+Plan Type | Individual | Family | Out-of-Pocket Max (Individual)
+Standard Plan | $500-$750 | $1,000-$1,500 | $2,500
+High Deductible Plan (HDHP) | $1,500 | $3,000 | $5,000
+Medicare Plans | $0-$250 | N/A | $2,850
+Medicaid Plans | $0-$100 | N/A | None
+
+================================================================================
+MEDICAL PROCEDURES & PRE-TEST REQUIREMENTS
+================================================================================
+
+1. LABORATORY TESTS
+
+Complete Blood Count (CBC)
+Purpose: Measures red blood cells, white blood cells, and platelets to detect anemia, infection, or blood disorders.
+Pre-Test Requirements: No fasting required. Avoid strenuous exercise 24 hours before. Normal daily activities are fine.
+Duration: 5 minutes (blood draw)
+Results: 24 hours
+
+Fasting Glucose Test
+Purpose: Measures blood sugar levels to screen for diabetes.
+Pre-Test Requirements: FASTING REQUIRED - No food or beverage (except water) for 8-12 hours before test. No gum, candy, or smoking. Discontinue if diabetic medications as directed by physician.
+Duration: 5 minutes (blood draw)
+Results: 24 hours
+
+Comprehensive Metabolic Panel (CMP)
+Purpose: Measures 14 components including glucose, electrolytes, kidney & liver function.
+Pre-Test Requirements: FASTING REQUIRED - No food/beverage (except water) for 10-12 hours. Avoid strenuous exercise 24 hours prior. Continue regular medications unless instructed otherwise. Discontinue vitamin supplements 24 hours before.
+Duration: 5-10 minutes (blood draw)
+Results: 24-48 hours
+
+Lipid Panel (Cholesterol Test)
+Purpose: Measures total cholesterol, LDL, HDL, and triglycerides to assess heart disease risk.
+Pre-Test Requirements: FASTING REQUIRED - No food for 12 hours. Water allowed. No alcohol for 24 hours before test. Avoid fatty meals for 3-4 days prior. Take regular medications.
+Duration: 5 minutes (blood draw)
+Results: 24 hours
+
+Thyroid Function Test (TSH, T3, T4)
+Purpose: Evaluates thyroid gland function to detect hyper/hypothyroidism.
+Pre-Test Requirements: Fasting not required. If on thyroid medications, take them after the test. Avoid biotin supplements for 3 days before (can interfere with results). Regular medications OK.
+Duration: 5 minutes (blood draw)
+Results: 24 hours
+
+2. IMAGING PROCEDURES
+
+Chest X-Ray
+Purpose: Visualizes lungs and heart to detect pneumonia, fractures, or heart disease.
+Pre-Test Requirements: Remove all metal objects (jewelry, buttons, zippers). Wear loose, metal-free clothing. Notify technician if pregnant. No special preparation needed.
+Duration: 10-15 minutes
+Radiation Dose: Low (equivalent to 10 days natural radiation)
+Results: 24-48 hours (radiologist review)
+
+Computed Tomography (CT) Scan
+Purpose: Detailed cross-sectional images for cancer detection, internal bleeding, trauma.
+Pre-Test Requirements: WITH CONTRAST: 4 hours NPO (nothing by mouth). Notify if allergic to contrast or shellfish. Verify kidney function (creatinine) if diabetic or >65 years. Wear metal-free clothing.
+WITHOUT CONTRAST: No special preparation; remove metal objects.
+Duration: 10-30 minutes (depends on body area)
+Results: 24-72 hours
+
+Magnetic Resonance Imaging (MRI)
+Purpose: Detailed images of soft tissues, organs; no radiation (uses magnetic field).
+Pre-Test Requirements: Remove ALL metal (pacemakers contraindicated; inform if have metallic implants). Wear loose, comfortable clothing. Fasting usually not required unless contrast injection. Avoid caffeine 24 hours prior to reduce anxiety.
+Duration: 30-60 minutes
+Noise Level: Loud (protective earmuffs provided)
+Results: 24-48 hours
+
+Abdominal Ultrasound
+Purpose: Evaluates gallbladder, liver, pancreas, spleen, kidneys using sound waves.
+Pre-Test Requirements: NPO (NOTHING BY MOUTH) for 6-8 hours. Wear comfortable, easy-to-remove clothing. Empty bladder before exam. Avoid carbonated beverages.
+Duration: 20-30 minutes
+Results: 24 hours (same-day for emergencies)
+
+3. CARDIAC PROCEDURES
+
+Electrocardiogram (ECG/EKG)
+Purpose: Records electrical activity of heart; detects arrhythmias, MI, structural abnormalities.
+Pre-Test Requirements: No fasting required. Wear loose-fitting clothing for easy electrode placement. Avoid caffeine 24 hours before. Avoid lotions/oils on chest.
+Duration: 5-10 minutes (resting) | 20-30 minutes (stress test)
+Results: Immediate to 24 hours
+
+Stress Test (Treadmill ECG)
+Purpose: Evaluates heart function during exercise; detects coronary artery disease.
+Pre-Test Requirements: FASTING 4-6 hours. Wear comfortable athletic shoes and loose clothing. NO caffeine/stimulants 24 hours prior. Avoid heavy meals (light snack OK 2 hours before). Continue cardiac medications. Notify if chest pain, shortness of breath, dizziness during procedure.
+Duration: 30-45 minutes
+Results: 24-48 hours
+
+================================================================================
+ADDITIONAL PROCEDURES & GUIDELINES
+================================================================================
+
+4. ENDOSCOPIC PROCEDURES
+
+Upper Endoscopy (EGD)
+Purpose: Direct visualization of esophagus, stomach, duodenum; diagnose ulcers, GERD, bleeding.
+Pre-Test Requirements: NPO 6-8 hours. Stop aspirin/NSAIDs 5 days before (risk of bleeding). Arrange transportation (sedation used). Sign consent forms. Remove dentures/contact lenses. Arrive 30 min early.
+Duration: 5-10 minutes procedure | 1-2 hours total visit
+Recovery: 30-60 minutes in recovery room. Throat sore for 24 hours. Soft diet advised.
+Results: Same day (biopsy results in 3-5 days)
+
+Colonoscopy
+Purpose: Screens/treats colon polyps, detects colorectal cancer, evaluates bleeding/diarrhea.
+Pre-Test Requirements: BOWEL PREP REQUIRED - Day before: clear liquid diet only, no red/purple fluids. Evening before: drink prescribed bowel prep solution (GoLYTELY, MiraLAX, etc.; results in multiple bowel movements). Day of: NPO 4-6 hours. Wear loose clothing. Arrange transportation. Remove valuables.
+Duration: 20-30 minutes procedure | 2-3 hours total visit
+Recovery: 30-60 minutes. Bloating/gas common. Light diet. Resume normal diet next day.
+Results: Same day discussion | detailed results in 1-2 weeks
+
+5. SURGICAL PROCEDURES
+
+Pre-Operative Requirements (All Surgeries)
+Pre-Op Evaluation: History & physical within 30 days. EKG if >50 years. Lab work (CBC, CMP, PT/INR). Chest X-ray if history of lung disease.
+
+Medication Management: Discontinue anticoagulants (warfarin, dabigatran) 5-7 days before. Stop aspirin 7 days before. Take cardiac/antihypertensive meds with sip of water morning of surgery. Do NOT take on day of surgery: diabetes meds, diuretics.
+
+Fasting (NPO): CRITICAL - Solid food 6-8 hours before. Clear liquids up to 2 hours before. This prevents aspiration during anesthesia.
+
+Skin Prep: Shower/bathe night before with antibacterial soap. Do NOT apply lotion/makeup. Remove nail polish. Avoid deodorant on surgical site.
+
+Day of Surgery: Arrive 1-2 hours early. Use bathroom before pre-op. Remove dentures, contact lenses, jewelry, hearing aids. Wear hospital gown provided.
+
+Post-Operative Care (General)
+Immediately Post-Op: Recovery room monitoring (vitals, pain control, nausea management). Gradually increase activity. Ice applied to reduce swelling.
+
+First 24-48 Hours: Rest at home. No driving (anesthesia effects). Pain management with prescribed medications. Elevate affected area. Compression if applicable. Soft diet, plenty of fluids.
+
+Wound Care: Keep incision clean & dry. Change dressings per instructions. Watch for signs of infection (increasing redness, warmth, pus, fever >101.5°F). Report immediately if present.
+
+Activity Progression: Return to light activities by day 3-5. Full activity in 2-6 weeks (varies by procedure). No heavy lifting (>10 lbs) for 4-6 weeks. Follow PT if prescribed.
+
+6. VACCINATION REQUIREMENTS
+
+Vaccine | Frequency | Age Group | Special Notes
+COVID-19 | Every 6 months | All ages | Updated boosters recommended
+Influenza (Flu) | Annually (Fall) | 6 months+ | LAIV contraindicated if immunocompromised
+Pneumococcal | 1-2 doses | >65 or high-risk | 2024 guideline: single dose (Pneumococcal20)
+Tdap | One dose + Td booster q10yr | All adults | Pertussis protection
+Measles/Mumps/Rubella | 2 doses | Age 1-2 | Contraindicated if pregnant
+Varicella (Chickenpox) | 2 doses | Age 1-2 | Or immunity documentation
+HPV | 2-3 doses | Age 9-45 | Better efficacy if <26 years
+Shingles (Shingrix) | 2 doses (2-6mo apart) | >50 years | Preferred over Zostavax
+
+Post-Vaccination Guidelines:
+- Observe for 15 minutes (common reactions occur immediately)
+- Mild fever, soreness at injection site, mild malaise are normal
+- Take acetaminophen/ibuprofen for fever or discomfort
+- Rest and hydrate well for 24-48 hours after
+- Report severe reactions immediately to clinic
+
+================================================================================
+INFECTION CONTROL & PATIENT RIGHTS
+================================================================================
+
+1. INFECTION PREVENTION MEASURES
+
+Universal Precautions:
+- All staff uses hand hygiene (wash/sanitize) before/after patient contact
+- Personal protective equipment (gloves, masks, gowns) used per procedure type
+- Instruments sterilized per CDC guidelines in authorized autoclave
+- Single-use equipment (syringes, needles) disposed in approved sharps containers
+- Respiratory droplet precautions for contagious respiratory conditions
+- Contact precautions for certain infectious conditions
+
+2. PATIENT RIGHTS & RESPONSIBILITIES
+
+Patient Rights:
+- Right to respectful, dignified care regardless of race, gender, religion, sexual orientation
+- Right to informed consent (understand procedure, risks, alternatives before proceeding)
+- Right to medical privacy (HIPAA compliance)
+- Right to access medical records (request within 5-7 business days)
+- Right to refuse treatment
+- Right to pain management
+- Right to provider continuity where possible
+- Right to file complaints/grievances without retaliation
+
+Patient Responsibilities:
+- Provide accurate medical/family history
+- Inform providers of current medications/supplements
+- Report new symptoms promptly
+- Attend appointments on time or cancel 24 hours in advance
+- Follow care plan recommendations
+- Treat staff with respect; no violence/threats tolerated
+- Pay bills per agreed payment plan
+- Notify of changes in contact information
+
+3. CANCELLATION POLICY
+Patients must cancel/reschedule appointments 24 hours in advance. Cancellations within 24 hours may be charged a cancellation fee ($50). No-shows (missed appointments without prior notice) are charged full fee ($150). Multiple no-shows may result in discharge from practice.
+
+4. EMERGENCY CONTACT & AFTER-HOURS POLICY
+
+Emergency Department: Open 24/7 for life-threatening conditions. Call 911 or visit ED directly.
+
+After-Hours Urgent Care: (6 PM - 8 AM weekdays, all day weekends) - Call main number for urgent nursing advice. On-call physician available for emergencies.
+
+Non-Urgent Issues: Schedule regular appointment or use online patient portal for messaging (response within 24-48 hours).

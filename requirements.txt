@@ -1,0 +1,17 @@
+langchain
+openai
+requests
+fastapi
+uvicorn[standard]
+sentence-transformers
+langchain-openai
+langgraph
+redis
+groq
+python-dotenv
+PyPDF2
+pydantic
+python-multipart
+reportlab
+SpeechRecognition
+pydub
